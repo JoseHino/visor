@@ -1,6 +1,6 @@
 # Cobertura de la web de turismo en el visor
 
-Generado el 2026-11-03 a partir de 1600 entradas de turismo.marbella.es (1506 recursos distintos).
+Generado el 2026-11-25 a partir de 1601 entradas de turismo.marbella.es (1507 recursos distintos).
 
 | Página de la web | Recursos | Capa · subcapa del visor | Sin ubicación |
 |---|---:|---|---:|
@@ -29,7 +29,7 @@ Generado el 2026-11-03 a partir de 1600 entradas de turismo.marbella.es (1506 re
 | /servicios/servicios-turisticos/alquiler-de-autobuses.html | 2 | Servicios turísticos · Alquiler de autobuses |  |
 | /servicios/servicios-turisticos/alquiler-de-aviones-y-helicopteros.html | 2 | Servicios turísticos · Alquiler aéreo | 1 |
 | /servicios/servicios-turisticos/alquiler-de-barcos.html | 38 | Servicios turísticos · Alquiler de barcos |  |
-| /servicios/servicios-turisticos/alquiler-de-coches.html | 39 | Servicios turísticos · Alquiler de coches |  |
+| /servicios/servicios-turisticos/alquiler-de-coches.html | 40 | Servicios turísticos · Alquiler de coches |  |
 | /servicios/servicios-turisticos/consigna-equipajes.html | 8 | Servicios turísticos · Consigna de equipajes | 2 |
 | /servicios/servicios-turisticos/experiencias-en-marbella.html | 36 | Servicios turísticos · Experiencias | 9 |
 | /servicios/servicios-turisticos/facilidades-caravanas.html | 3 | Servicios turísticos · Caravanas | 1 |
@@ -44,18 +44,18 @@ Generado el 2026-11-03 a partir de 1600 entradas de turismo.marbella.es (1506 re
 | /vive/alojamientos/campings.html | 3 | Alojamientos · Campings |  |
 | /vive/alojamientos/hostales-1e.html | 20 | Alojamientos · Hostales * |  |
 | /vive/alojamientos/hostales-2e.html | 3 | Alojamientos · Hostales ** |  |
-| /vive/alojamientos/hoteles-1e.html | 4 | Alojamientos · Hoteles * |  |
+| /vive/alojamientos/hoteles-1e.html | 5 | Alojamientos · Hoteles * |  |
 | /vive/alojamientos/hoteles-2e.html | 9 | Alojamientos · Hoteles ** |  |
 | /vive/alojamientos/hoteles-3e.html | 8 | Alojamientos · Hoteles *** |  |
-| /vive/alojamientos/hoteles-4e.html | 18 | Alojamientos · Hoteles **** |  |
+| /vive/alojamientos/hoteles-4e.html | 19 | Alojamientos · Hoteles **** |  |
 | /vive/alojamientos/hoteles-5e.html | 8 | Alojamientos · Hoteles ***** |  |
 | /vive/alojamientos/hoteles-5gl.html | 4 | Alojamientos · Hoteles ***** GL |  |
 | /vive/alojamientos/hoteles-apartamento-4e.html | 5 | Alojamientos · Hoteles Apto. **** |  |
 | /vive/alojamientos/hoteles-apto.html | 2 | Alojamientos · Hoteles Apto. *** |  |
-| /vive/alojamientos/pensiones.html | 12 | Alojamientos · Pensiones |  |
+| /vive/alojamientos/pensiones.html | 11 | Alojamientos · Pensiones |  |
 | /vive/compras/centros-comerciales.html | 14 | Compras · Centros comerciales |  |
 | /vive/compras/firmas-de-moda.html | 41 | Compras · Firmas de moda |  |
-| /vive/compras/mercados-de-abastos-y-mercadillos.html | 14 | Compras · Mercadillos y mercados |  |
+| /vive/compras/mercados-de-abastos-y-mercadillos.html | 13 | Compras · Mercadillos y mercados |  |
 | /vive/cultura/centros-culturales-municpales.html | 15 | Cultura · Centros culturales municipales |  |
 | /vive/cultura/galerias-y-talleres-de-arte.html | 37 | Cultura · Galerías y talleres de arte | 2 |
 | /vive/cultura/patrimonio-historico/arqueologia.html | 6 | Cultura · Arqueología |  |

@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-03",
+ "generado": "2026-11-25",
  "grupos": [
   {
    "id": "mar",
@@ -498,7 +498,7 @@
      "id": "hoteles",
      "titulo": "Hoteles",
      "icono": null,
-     "n": 150,
+     "n": 149,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": null,
@@ -507,7 +507,7 @@
      "pendiente": null,
      "visible": false,
      "web": null,
-     "n_web": 93,
+     "n_web": 94,
      "padre": null,
      "complementaria": false,
      "agrupa": true,
@@ -538,7 +538,7 @@
      "id": "hoteles_5",
      "titulo": "Hoteles *****",
      "icono": "hoteles_5",
-     "n": 11,
+     "n": 10,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es; Registro de Turismo de Andalucía (OpenRTA)",
@@ -570,7 +570,7 @@
      "web": [
       "https://turismo.marbella.es/vive/alojamientos/hoteles-4e.html"
      ],
-     "n_web": 18,
+     "n_web": 19,
      "padre": "hoteles",
      "complementaria": false,
      "agrupa": false,
@@ -580,7 +580,7 @@
      "id": "hoteles_3",
      "titulo": "Hoteles ***",
      "icono": "hoteles_3",
-     "n": 16,
+     "n": 15,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es; Registro de Turismo de Andalucía (OpenRTA)",
@@ -601,7 +601,7 @@
      "id": "hoteles_2",
      "titulo": "Hoteles **",
      "icono": "hoteles_2",
-     "n": 13,
+     "n": 14,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es; Registro de Turismo de Andalucía (OpenRTA)",
@@ -633,7 +633,7 @@
      "web": [
       "https://turismo.marbella.es/vive/alojamientos/hoteles-1e.html"
      ],
-     "n_web": 4,
+     "n_web": 5,
      "padre": "hoteles",
      "complementaria": false,
      "agrupa": false,
@@ -738,7 +738,7 @@
      "web": [
       "https://turismo.marbella.es/vive/alojamientos/pensiones.html"
      ],
-     "n_web": 12,
+     "n_web": 11,
      "padre": "hoteles",
      "complementaria": false,
      "agrupa": false,
@@ -1206,7 +1206,7 @@
      "id": "mercadillos",
      "titulo": "Mercados y mercadillos",
      "icono": "mercadillos",
-     "n": 16,
+     "n": 15,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es; OpenStreetMap (ODbL)",
@@ -1217,7 +1217,7 @@
      "web": [
       "https://turismo.marbella.es/vive/compras/mercados-de-abastos-y-mercadillos.html"
      ],
-     "n_web": 14,
+     "n_web": 13,
      "padre": null,
      "complementaria": false,
      "agrupa": false,
@@ -2199,7 +2199,7 @@
      "id": "alquiler_coches",
      "titulo": "Alquiler de coches",
      "icono": "alquiler_coches",
-     "n": 39,
+     "n": 40,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es",
@@ -2210,7 +2210,7 @@
      "web": [
       "https://turismo.marbella.es/servicios/servicios-turisticos/alquiler-de-coches.html"
      ],
-     "n_web": 39,
+     "n_web": 40,
      "padre": null,
      "complementaria": false,
      "agrupa": false,
